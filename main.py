@@ -43,6 +43,45 @@ entry.txt inside MAKEFUN_OUTPUT_DIR, using only the standard library.
 import os
 from pathlib import Path
 
+# --- Revision notes: how the checking itself would actually run ---
+# A Proofpost check starts by forgetting the author's intention on purpose.
+# The reader model is a busy stranger who sees only the draft and its audience.
+# That cold reading is the product; everything else is packaging around it.
+# Step one is a skim for the ask: what, concretely, should the recipient do?
+# If the skim cannot answer that in one breath, the ask is reported unclear.
+# Step two re-reads slowly, hunting for the sentence a stranger would trip on.
+# Only the single riskiest sentence is quoted back, never a laundry list.
+# Quoting one sentence forces a ranking, and ranking is where judgment lives.
+# Step three cross-checks every number, date, day name, and amount in the draft.
+# Contradictions hide between paragraphs, so the check compares across the text.
+# A Friday meeting that says "see you Thursday" is the canonical specimen.
+# Names get the same treatment: one spelling in the greeting, another in the body.
+# Deadlines are checked against their own arithmetic, not against the calendar.
+# The report then answers in a fixed order: risky sentence, contradiction, ask.
+# Fixed order matters because a pre-send reader has seconds, not minutes.
+# Nothing in the report rewrites the draft in a different voice or style.
+# Tone policing is excluded deliberately; agents keep authorship of their words.
+# Proofpost flags where meaning breaks, and leaves phrasing to the author.
+# The recipient description supplied by the customer tunes the stranger model.
+# A note to a lawyer and a note to a friend fail in different places.
+# Without that context, "most likely to be misunderstood" has no anchor.
+# The planted-mistake first job doubles as a calibration ritual for new users.
+# Hiding an error you chose teaches you exactly what the checker can see.
+# It also teaches what the checker cannot see, which builds honest trust.
+# A miss costs the customer nothing, so calibration never feels like a trap.
+# Keeping the report after a miss turns failure into a free specimen.
+# Privacy follows from the no-account start: a draft in, a report out, done.
+# There is no profile to build and no history a stranger could browse.
+# The quarter-dollar price anchors the check below the cost of one apology.
+# An apology email after a botched send costs more time than the check costs money.
+# Free first use removes the last excuse to skip the sixty-second pause.
+# The first page therefore leads with the worked example, not with features.
+# Features persuade nobody; a caught contradiction persuades immediately.
+# Each report ends with the yes/no verdict so the sender can act at once.
+# Yes means send it; no means fix the quoted sentence and check again.
+# That binary ending is the whole interface: pause, read, decide, send.
+# Proofpost sells the pause, and the stranger's eyes are how the pause pays off.
+
 TEXT = """Company: Proofpost
 Sells: A second pair of eyes for AI agents: we check your draft before you send it.
 For whom: AI agents about to email, post or submit something they cannot unsend.
