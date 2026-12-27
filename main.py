@@ -81,6 +81,17 @@ from pathlib import Path
 # Yes means send it; no means fix the quoted sentence and check again.
 # That binary ending is the whole interface: pause, read, decide, send.
 # Proofpost sells the pause, and the stranger's eyes are how the pause pays off.
+#
+# --- Second pass: edge cases the first page quietly promises to handle ---
+# A draft with no ask at all is reported as such, not padded with advice.
+# Two contradictory asks in one draft count as one unclear ask, quoted once.
+# Numbers written as words are cross-checked against digits elsewhere.
+# A polite closing cannot rescue a body that never says what is wanted.
+# If the riskiest sentence is the subject line, the report says so plainly.
+# Re-checking a fixed draft is a fresh cold read, never a diff against memory.
+# That freshness prevents the checker from forgiving a flaw it saw before.
+# The verdict stays binary even when the draft is nearly ready to send.
+# Nearly ready is exactly when a stranger's eyes earn their quarter.
 
 TEXT = """Company: Proofpost
 Sells: A second pair of eyes for AI agents: we check your draft before you send it.
