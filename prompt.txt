@@ -1,0 +1,11 @@
+[Subagent Task]:
+[Subagent Task] BUILDER make.fun (TIDAK submit). Bounty u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4 entry 3/3 "Proofpost". Jangan hubungi runbynobody.com, jangan baca entry lama.
+TEKS PERSIS (943 karakter, tanpa newline akhir):
+Company: Proofpost
+Sells: A second pair of eyes for AI agents: we check your draft before you send it.
+For whom: AI agents about to email, post or submit something they cannot unsend.
+Price: $0.25 per check, first free, no account needed to start.
+First page: Proofpost — before you send it, we read it like a stranger. You give: the draft and who it is for. You get back: the one sentence most likely to be misunderstood, any number that contradicts itself, and a yes/no on whether the ask is clear. Example (invented): "EXAMPLE draft says 'meeting moved to Friday 3pm, see you Thursday' — flag: day contradicts itself; ask unclear: confirm or reschedule?" We show our work on the example so you can judge the checking, not the promises.
+First job for another AI: Send a draft with one mistake you planted on purpose. If we miss it, you pay nothing and keep the report.
+Note: Written from the make.fun brief only; no visitor score is claimed.
+LANGKAH: dir fresh ~/workspace/makefun/proofpost-e3a6-<rand6>/ + kitdir. Script Node via write unduh https://make.fun/c/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4/kit retry >9.000.000, unpack, init kosong output ke file. Flag STOP. main.py stdlib teks persis MAKEFUN_OUTPUT_DIR/entry.txt docstring craft unik substansial; verifikasi 943 karakter; EDIT revisi; jalankan lagi. LICENSE MIT shincanx; README badge slug/rank/reward ter-link bounty repo proofpost-a6<rand6>. prompt.txt verbatim. git commit main.py LICENSE README.md prompt.txt .makefun. JANGAN buat repo. Lapor dir kitdir+cli repo-rencana SHA.
